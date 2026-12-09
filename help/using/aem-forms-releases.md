@@ -23,9 +23,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: a01f70f8731cff20868384e1448c6c13a8f2869c
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '17500'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Versiones de AEM [!DNL Forms] {#aem-forms-releases}
 
@@ -118,18 +118,18 @@ Este artículo proporciona información para:
         <strong style="display:block; margin:10px 0;">Instaladores completos de Forms Designer de 64 bits (LTS 3)</strong>
         <ul>
           <li>
-            <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/english/aemforms_designer_6_6_0_wwe_win.zip">
+            <a href="https://experience.adobe.com/#/downloads/content/software-distribution/es/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/english/aemforms_designer_6_6_0_wwe_win.zip">
               Instalador de idioma inglés
             </a>
           </li>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/french/aemforms_designer_6_6_0_wwf_win.zip">
-              Instalador de francés
+              Instalador de idioma francés
             </a>
           </li>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/german/aemforms_designer_6_6_0_d_win.zip">
-              Instalador de alemán
+              Instalador de idioma alemán
             </a>
           </li>
           <li>
@@ -139,7 +139,7 @@ Este artículo proporciona información para:
           </li>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/spanish/aemforms_designer_6_6_0_wws_win.zip">
-              Instalador de español
+              Instalador de idioma español
             </a>
           </li>
         </ul>
@@ -312,7 +312,7 @@ Este artículo proporciona información para:
       <td>25 de noviembre de 2026</td>
       <td>
         <a href="https://experienceleague.adobe.com/es/docs/experience-manager-65/content/release-notes/release-notes">
-          Paquete de complemento del paquete de servicio 26 de AEM 6.5 Forms para Forms para AEM 6.5.26.0
+          Paquete de complementos de formularios de AEM 6.5 Forms Service Pack 26 para AEM 6.5.26.0
         </a>
       </td>
       <td>
@@ -339,21 +339,21 @@ Este artículo proporciona información para:
         <p>El paquete de compatibilidad y Workbench no se incluyen en el SP26.</p>
         <b style="display:block; margin:10px 0;">SDK</b>
         <ul>
-          <li><a href="https://repo1.maven.org/maven2/com/adobe/aemfd/aemfd-client-sdk/6.0.1540/">AEM Forms Client SDK</a></li>
+          <li><a href="https://repo1.maven.org/maven2/com/adobe/aemfd/aemfd-client-sdk/6.0.1540/">SDK de cliente de AEM Forms</a></li>
         </ul>
         <b style="display:block; margin:10px 0;">Programas de instalación de parches de 64 bits de Forms Designer</b>
         <ul>
           <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_English_Cumulative_QF.msp">Instalador de idioma inglés</a></li>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_French_Cumulative_QF.msp">Instalador de francés</a></li>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_German_Cumulative_QF.msp">Instalador de alemán</a></li>
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_French_Cumulative_QF.msp">Instalador de idioma francés</a></li>
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_German_Cumulative_QF.msp">Instalador de idioma alemán</a></li>
           <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_Japanese_Cumulative_QF.msp">Instalador de idioma japonés</a></li>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_Spanish_Cumulative_QF.msp">Instalador de español</a></li>
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/Designer-Patch/sp26_x64/Designer6.5.0_Spanish_Cumulative_QF.msp">Instalador de idioma español</a></li>
         </ul>
       </td>
       <td>
-        <p>Programa de instalación de parches de AEM Forms OSGi: 6.0.1540</p>
-        <p>Programa de instalación de parches de AEM Forms JEE: 6-5-0-136</p>
-        <p>AEM Forms Client SDK: 6.0.1540</p>
+        <p>Instalador de parches de AEM Forms OSGi: 6.0.1540</p>
+        <p>Instalador de parches JEE para AEM Forms: 6-5-0-136</p>
+        <p>SDK de cliente de AEM Forms: 6.0.1540</p>
       </td>
     </tr>
     <tr>
@@ -1029,7 +1029,7 @@ Este artículo proporciona información para:
         </ul>
         <b style="display:block; margin:10px 0;">SDK</b>
         <ul>
-          <li><a href="https://mvnrepository.com/artifact/com.adobe.aemfd/aemfd-client-sdk">AEM Forms Client SDK</a></li>
+          <li><a href="https://mvnrepository.com/artifact/com.adobe.aemfd/aemfd-client-sdk">SDK de cliente de AEM Forms</a></li>
      </ul> </td>
       <td>
         <p>Programa de instalación de AEM Forms JEE: AEMForms-6.5.0-0037<br /> </p> Complemento de paquetes de AEM Forms: 6.0.566</p> <p>SDK de cliente: 6.0.566<br /></td>
@@ -1062,7 +1062,7 @@ Este artículo proporciona información para:
         </ul>
         <b style="display:block; margin:10px 0;">SDK</b>
         <ul>
-          <li><a href="https://mvnrepository.com/artifact/com.adobe.aemfd/aemfd-client-sdk">AEM Forms Client SDK</a></li>
+          <li><a href="https://mvnrepository.com/artifact/com.adobe.aemfd/aemfd-client-sdk">SDK de cliente de AEM Forms</a></li>
      </ul> </td>
       <td>
         <p>Programa de instalación de AEM Forms JEE: AEMForms-6.5.0-0032<br /> </p> Complemento Paquetes de AEM Forms: 6.0.490</p> <p>SDK de cliente: 6.0.490<br /> </p><p>Paquete de compatibilidad de AEM Forms: 2.0.40</p><p>Parche de AEM Forms Designer: 650.017</p><p>AEM Forms en paquete JEE incrustrado: 5.0.18</p></td>
