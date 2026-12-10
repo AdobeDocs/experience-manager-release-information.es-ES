@@ -21,10 +21,10 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: ht
-source-wordcount: '1325'
-ht-degree: 100%
+source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # [!DNL Experience Manager] Hoja de ruta de versiones {#aem-releases-roadmap}
 
@@ -61,14 +61,14 @@ Las próximas versiones para [!DNL Experience Manager] as a [!DNL Cloud Service]
 | Versión de mantenimiento [29023](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Actualización automática | Del 26 al 28 de octubre de 2026 | Actualizado |
 | Nuevas funciones de la versión [2026.10.0](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Activación de funciones | 29 de octubre de 2026 | Activado |
 | Versión de mantenimiento [29251](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Actualización automática | Del 9 al 11 de noviembre de 2026 | Actualizado |
-| Publicación de funciones [2026.11.0](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Activación de funciones | 19 de noviembre de 2026 | Activado |
+| Publicación de funciones [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | Activación de funciones | 19 de noviembre de 2026 | Activado |
+| Versión de mantenimiento [29643](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Actualización automática | Del 7 al 9 de diciembre de 2026 | Actualizado |
+| Versión de característica [2026.12.0](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Activación de funciones | 10 de diciembre de 2026 | Activado |
 
 ### Próximas versiones de [!DNL Cloud Service] {#upcoming}
 
 | Versión | Evento | Programación | Estado |
 |---|---|---|---|
-| Versión de mantenimiento [29643](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Actualización automática | Del 7 al 9 de diciembre de 2026 | Público destinatario |
-| Nuevas funciones de la versión 2026.12.0 | Activación de funciones | 10 de diciembre de 2026 | Público destinatario |
 | Versión de mantenimiento | Actualización automática | 11-13 de enero de 2027 | Público destinatario |
 | Versión de mantenimiento | Actualización automática | 25-27 de enero de 2027 | Público destinatario |
 | Publicación de funciones 2027.1.0 | Activación de funciones | 28 de enero de 2027 | Público destinatario |
@@ -101,7 +101,7 @@ Las actualizaciones del producto de [!DNL Experience Manager] 6.5 LTS se suminis
 | [!DNL Experience Manager] Service Pack 4 de 6.5 LTS | 6.5.LTS.SP4 | Service Pack | 18 de febrero de 2027 | Público destinatario |
 | [!DNL Experience Manager] Service Pack 5 de 6.5 LTS | 6.5.LTS.SP5 | Service Pack | 20 de mayo de 2027 | Público destinatario |
 | [!DNL Experience Manager] Service Pack 6 de 6.5 LTS | 6.5.LTS.SP6 | Service Pack | 19 de agosto de 2027 | Público destinatario |
-| [!DNL Experience Manager] Service Pack 7 de 6.5 LTS | 6.5.LTS.SP7 | Service Pack | 18 de noviembre de 2027 | Público destinatario |
+| [!DNL Experience Manager] Service Pack 7 de 6.5 LTS | 6.5.LTS.SP7 | Service Pack | 18 de noviembre de 2027 | Objetivo |
 
 >[!NOTE]
 >
